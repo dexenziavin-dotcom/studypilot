@@ -1,0 +1,118 @@
+/* STUDYPILOT - user-selected visual system */
+:root {
+    --purple: #15803d;
+    --blue: #15803d;
+    --blue-dark: #166534;
+    --primary-color: #15803d;
+    --accent-color: #15803d;
+}
+
+*, *::before, *::after {
+    font-family: "Times New Roman", Times, serif !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+html, body, .app-layout, .main-content, .page-content {
+    background-image: none !important;
+}
+
+body { font-family: "Times New Roman", Times, serif !important; }
+
+/* Darker navy sidebar; keep its navigation text white. */
+.sidebar {
+    background: #070d18 !important;
+    background-image: none !important;
+    border-right: 1px solid #263244 !important;
+    box-shadow: none !important;
+}
+.sidebar .brand h2, .sidebar .brand small,
+.sidebar .nav-label, .sidebar .nav-link,
+.sidebar .nav-link span, .sidebar .sidebar-footer,
+.sidebar .sidebar-footer strong, .sidebar .sidebar-footer small {
+    color: #ffffff !important;
+}
+.sidebar .nav-link { background: transparent !important; border-left: 3px solid transparent; }
+.sidebar .nav-link:hover { background: #142033 !important; }
+.sidebar .nav-link.active { background: #1b2b40 !important; border-left-color: #22a447 !important; }
+.sidebar .nav-link span { color: #d1d9e4 !important; }
+.sidebar .brand-icon, .sidebar .profile-avatar { background: #152235 !important; color: #ffffff !important; }
+
+/* All buttons are black with white text; keep their functional states. */
+button, .primary-btn, .secondary-btn, .small-btn, .text-btn,
+.planner-view, input[type="button"], input[type="submit"] {
+    background: #000000 !important;
+    color: #ffffff !important;
+    border: 1px solid #000000 !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+    background-image: none !important;
+}
+button:hover, .primary-btn:hover, .secondary-btn:hover,
+.small-btn:hover, .text-btn:hover, .planner-view:hover {
+    background: #292929 !important;
+    color: #ffffff !important;
+}
+button:disabled { background: #666666 !important; color: #ffffff !important; }
+
+/* Flat surfaces: no gradients, rounded cards or elevation. */
+.panel, .stat-card, .summary-card, .course-card,
+.course-summary, .course-form-panel, .coming-soon,
+.dashboard-insight, .revision-item, .task-item,
+.planner-form-panel, .planner-schedule, .planner-stat {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background-image: none !important;
+}
+.stat-card, .panel, .summary-card, .course-card,
+.course-form-panel, .planner-form-panel, .planner-schedule {
+    border: 1px solid #d5dbe2 !important;
+}
+.progress-track, .progress-fill, .chart-bar, .stat-icon,
+.insight-mark, .coming-icon, .timer-icon, .brand-icon,
+.profile-avatar, .status-dot {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background-image: none !important;
+}
+.progress-fill, .chart-bar { background: #16803d !important; }
+
+/* Convert purple accent typography to green, without making all text green. */
+.purple, .text-purple, .text-primary, .accent-text,
+.stat-icon.purple, .timer-icon, .unit-code,
+.progress-caption strong, .summary-card h2,
+.stat-card h2, .planner-stat strong,
+.priority-label, .assessment-countdown,
+.activity-summary strong, .activity-chart .chart-column small,
+.dashboard-insight .eyebrow, .eyebrow {
+    color: #15803d !important;
+}
+.insight-mark { color: #ffffff !important; background: #15803d !important; }
+.stat-icon { background: #edf5ef !important; color: #15803d !important; }
+.stat-icon.green, .stat-icon.orange, .stat-icon.blue, .stat-icon.purple { background: #edf5ef !important; color: #15803d !important; }
+
+/* Simple monochrome navigation symbols rather than decorative multicolour icons. */
+.navigation .nav-link span {
+    display: inline-block;
+    width: 22px;
+    margin-right: 8px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: normal;
+}
+
+/* Inputs remain white, rectangular and readable. */
+input, select, textarea {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-family: "Times New Roman", Times, serif !important;
+}
+
+/* Status colours remain meaningful; accent labels are green. */
+.planner-status.completed { color: #15803d !important; }
+.planner-status.overdue { color: #b91c1c !important; }
+.planner-status.pending { color: #8a5a00 !important; }
+
+@media (max-width: 800px) {
+    .sidebar.open { box-shadow: none !important; }
+}

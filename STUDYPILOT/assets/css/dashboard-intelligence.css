@@ -1,0 +1,181 @@
+/* STUDYPILOT dashboard intelligence additions */
+
+.dashboard-insight {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin: 22px 0;
+    padding: 20px 22px;
+    border: 1px solid rgba(83, 109, 254, 0.16);
+    background: linear-gradient(115deg, rgba(83, 109, 254, 0.09), rgba(137, 103, 237, 0.07));
+}
+.dashboard-insight .insight-mark {
+    display: grid;
+    place-items: center;
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    color: #fff;
+    background: linear-gradient(135deg, #536dfe, #8967ed);
+    font-size: 20px;
+}
+.dashboard-insight h2 {
+    margin: 2px 0 5px;
+    font-size: 17px;
+}
+.dashboard-insight p:last-child {
+    margin: 0;
+    color: #697386;
+    line-height: 1.55;
+}
+.activity-summary {
+    display: flex;
+    align-items: baseline;
+    gap: 9px;
+    margin: 18px 0 10px;
+}
+.activity-summary strong {
+    color: #202b45;
+    font-size: 22px;
+}
+.activity-summary span {
+    color: #8791a8;
+    font-size: 12px;
+}
+.activity-chart {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 180px;
+    padding: 14px 8px 0;
+}
+.activity-chart .chart-column {
+    display: flex;
+    position: relative;
+    flex: 1;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 7px;
+    height: 160px;
+    flex-direction: column;
+    min-width: 0;
+}
+.activity-chart .chart-bar {
+    width: min(30px, 70%);
+    min-height: 3px;
+    border-radius: 8px 8px 3px 3px;
+    background: linear-gradient(180deg, #7488ff, #536dfe);
+    transition: height .25s ease;
+}
+.activity-chart .chart-column small {
+    color: #536dfe;
+    font-size: 10px;
+    min-height: 12px;
+}
+.activity-chart .chart-column span {
+    color: #8791a8;
+    font-size: 11px;
+}
+.assessment-form {
+    display: grid;
+    gap: 9px;
+    margin: 16px 0;
+}
+.assessment-form input,
+.assessment-form select {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 11px;
+    border: 1px solid #e3e8f1;
+    border-radius: 9px;
+    background: #fff;
+    color: #202b45;
+    font: inherit;
+    font-size: 12px;
+}
+.assessment-form-row {
+    display: flex;
+    gap: 8px;
+}
+.assessment-form-row > * {
+    flex: 1;
+}
+.assessment-form .primary-btn {
+    padding: 9px 15px;
+}
+.assessment-list {
+    display: grid;
+    gap: 10px;
+}
+.assessment-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 0;
+    border-top: 1px solid #edf0f5;
+}
+.assessment-details {
+    display: grid;
+    flex: 1;
+    gap: 4px;
+    min-width: 0;
+}
+.assessment-details strong {
+    color: #27334d;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+.assessment-details small {
+    color: #8791a8;
+    font-size: 11px;
+}
+.assessment-countdown {
+    flex: 0 0 auto;
+    padding: 5px 8px;
+    border-radius: 20px;
+    background: #eef2ff;
+    color: #536dfe;
+    font-size: 10px;
+    font-weight: 700;
+}
+.assessment-countdown.urgent,
+.assessment-countdown.overdue {
+    background: #fff0e8;
+    color: #d7652e;
+}
+.assessment-delete {
+    border: 0;
+    background: transparent;
+    color: #9aa3b5;
+    cursor: pointer;
+    font-size: 19px;
+}
+.assessment-delete:hover {
+    color: #e46b78;
+}
+.priority-label.priority-2 {
+    background: #fff5df;
+    color: #a66a00;
+}
+.priority-label.priority-3,
+.priority-label.priority-4 {
+    background: #fff0e8;
+    color: #c65d2d;
+}
+@media (max-width: 600px) {
+    .dashboard-insight {
+        padding: 16px;
+    }
+    .assessment-form-row {
+        flex-direction: column;
+    }
+    .assessment-item {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+    .assessment-countdown {
+        margin-left: auto;
+    }
+}

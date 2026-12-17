@@ -1,0 +1,15 @@
+/* STUDYPILOT Academic Reminder Centre */
+.reminder-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:20px 0}
+.reminder-stat{background:#fff;border:1px solid #d5dbe2;padding:18px;display:flex;flex-direction:column;gap:8px}
+.reminder-stat span{color:#667085;font-size:14px}.reminder-stat strong{font-size:28px;color:#15803d}
+.reminder-permission{padding:14px 16px;margin:16px 0;background:#f4f7f5;border-left:4px solid #15803d}
+.reminder-form-panel,.reminder-list-panel{padding:20px;margin:18px 0}
+.reminder-form{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1.2fr auto;gap:10px;align-items:center}
+.reminder-form input,.reminder-form select{min-width:0;width:100%;padding:11px;border:1px solid #cbd2da;background:#fff}
+.reminder-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:15px 0;border-bottom:1px solid #e5e7eb;align-items:center}
+.reminder-row:last-child{border-bottom:0}.reminder-row h3{margin:0 0 5px;font-size:17px}.reminder-row p{margin:3px 0;color:#667085;font-size:14px}
+.reminder-kind{display:inline-block;color:#15803d;font-size:12px;font-weight:bold;text-transform:uppercase;margin-bottom:5px}
+.reminder-state{font-size:12px;font-weight:bold}.reminder-state.overdue{color:#b91c1c}.reminder-state.today{color:#a16207}.reminder-state.completed{color:#15803d}
+.reminder-actions{display:flex;gap:7px;flex-wrap:wrap}.reminder-actions button{padding:7px 10px}.reminder-note{font-size:13px;color:#667085;line-height:1.5;margin:16px 0}
+@media(max-width:900px){.reminder-form{grid-template-columns:repeat(2,minmax(0,1fr))}.reminder-form button{grid-column:span 2}}
+@media(max-width:560px){.reminder-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.reminder-form{grid-template-columns:1fr}.reminder-form button{grid-column:auto}.reminder-row{grid-template-columns:1fr}.reminder-actions{justify-content:flex-start}}

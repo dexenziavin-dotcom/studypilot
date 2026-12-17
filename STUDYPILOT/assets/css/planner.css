@@ -1,0 +1,72 @@
+/* STUDYPILOT - Study Planner layout */
+.planner-summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin: 22px 0;
+    border: 1px solid #d5dbe2;
+    background: #ffffff;
+}
+.planner-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    padding: 17px;
+    border-right: 1px solid #d5dbe2;
+}
+.planner-stat:last-child { border-right: 0; }
+.planner-stat span { color: #64748b; font-size: 13px; }
+.planner-stat strong { color: #15803d; font-size: 25px; }
+.planner-form-panel, .planner-schedule {
+    margin-bottom: 22px;
+    padding: 22px;
+    border: 1px solid #d5dbe2;
+    background: #ffffff;
+}
+.planner-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+.planner-form-grid .form-group { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.planner-form-grid label, .planner-controls label { font-size: 13px; font-weight: 600; }
+.planner-form-grid input, .planner-form-grid select,
+.planner-form-grid textarea, .planner-controls input {
+    width: 100%; min-width: 0; padding: 10px 11px;
+    border: 1px solid #cbd5e1; background: #ffffff; color: #1f2937;
+}
+.planner-form-grid textarea { resize: vertical; }
+.planner-form-grid .form-group:last-child { grid-column: 1 / -1; }
+.planner-form-panel .form-actions { display: flex; gap: 9px; margin-top: 16px; }
+.planner-controls { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin: 22px 0; }
+.planner-views { display: flex; flex-wrap: wrap; gap: 0; }
+.planner-views .planner-view { padding: 9px 16px; }
+.planner-views .planner-view.active { background: #15803d !important; border-color: #15803d !important; color: #ffffff !important; }
+.planner-controls .form-group { width: 200px; display: flex; flex-direction: column; gap: 7px; }
+.planner-schedule-heading { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #d5dbe2; margin-bottom: 8px; }
+.planner-schedule-heading h2 { margin: 0 0 6px; font-size: 19px; }
+.planner-schedule-heading p { margin: 0 0 12px; color: #64748b; font-size: 13px; }
+.planner-activity { display: grid; grid-template-columns: 85px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 15px 7px; border-bottom: 1px solid #e5e7eb; }
+.planner-activity:last-child { border-bottom: 0; }
+.planner-activity-time { color: #15803d; font-weight: bold; font-size: 14px; }
+.planner-activity-details { min-width: 0; }
+.planner-activity-details h3 { margin: 0 0 5px; font-size: 16px; overflow-wrap: anywhere; }
+.planner-activity-details p { margin: 3px 0; color: #64748b; font-size: 13px; overflow-wrap: anywhere; }
+.planner-activity-actions { display: flex; flex-wrap: wrap; gap: 5px; }
+.planner-activity-actions button { padding: 7px 9px; font-size: 12px; }
+.planner-status { display: inline-block; margin-top: 6px; font-size: 12px; font-weight: bold; }
+.planner-status.completed { color: #15803d; }
+.planner-status.overdue { color: #b91c1c; }
+.planner-status.pending { color: #8a5a00; }
+.planner-activity.is-completed h3 { color: #64748b; text-decoration: line-through; }
+@media (max-width: 760px) {
+    .planner-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .planner-stat:nth-child(2) { border-right: 0; }
+    .planner-stat:nth-child(-n+2) { border-bottom: 1px solid #d5dbe2; }
+    .planner-form-grid { grid-template-columns: 1fr; }
+    .planner-form-grid .form-group:last-child { grid-column: auto; }
+    .planner-controls { align-items: stretch; flex-direction: column; }
+    .planner-controls .form-group { width: 100%; }
+    .planner-activity { grid-template-columns: 1fr; gap: 7px; }
+    .planner-activity-actions { margin-top: 5px; }
+}

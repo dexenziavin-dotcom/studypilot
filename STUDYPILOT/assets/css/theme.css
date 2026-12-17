@@ -1,0 +1,22 @@
+/* STUDYPILOT visual preferences: dark sidebar, green accents, black rounded controls. */
+:root{--purple:#15803d;--blue:#15803d;--blue-dark:#166534;--primary-color:#15803d;--accent-color:#15803d;--green:#15803d;}
+.sidebar{background:#070d18!important;border-right:1px solid #263244!important;}
+.sidebar .brand h2,.sidebar .brand small,.sidebar .nav-label,.sidebar .nav-link,.sidebar .nav-link span,.sidebar .sidebar-footer,.sidebar .sidebar-footer strong,.sidebar .sidebar-footer small{color:#fff!important;}
+.sidebar .nav-link{background:transparent!important;border-left:3px solid transparent;}
+.sidebar .nav-link:hover{background:#142033!important;}
+.sidebar .nav-link.active{background:#1b2b40!important;border-left-color:#22a447!important;}
+.sidebar .brand-icon,.sidebar .profile-avatar{background:#152235!important;color:#fff!important;}
+button,.primary-btn,.secondary-btn,.small-btn,.text-btn,.planner-view,input[type=button],input[type=submit]{background:#000!important;color:#fff!important;border:1px solid #000!important;border-radius:9px!important;box-shadow:none!important;}
+button:hover,.primary-btn:hover,.secondary-btn:hover,.small-btn:hover,.text-btn:hover,.planner-view:hover{background:#292929!important;color:#fff!important;}
+button:disabled{background:#666!important;color:#fff!important;}
+input,select,textarea{border-radius:8px;}
+.eyebrow,.purple,.text-purple,.text-primary,.accent-text,.priority-label,.assessment-countdown,.summary-card h2,.stat-card h2,.planner-stat strong,.activity-summary strong{color:#15803d!important;}
+.progress-fill,.chart-bar,.module-progress i{background:#16803d!important;}
+.stat-icon{background:#edf5ef!important;color:#15803d!important;}
+.stat-icon.green,.stat-icon.orange,.stat-icon.blue,.stat-icon.purple{background:#edf5ef!important;color:#15803d!important;}
+.insight-mark{color:#fff!important;background:#15803d!important;}
+/* A continuous workspace: panels blend into the page, with only soft depth. */
+.panel,.stat-card,.summary-card,.course-card,.course-form-panel,.planner-form-panel,.planner-schedule,.coming-soon,.dashboard-insight,.module-stat{border:0!important;box-shadow:0 5px 22px rgba(15,23,42,.055)!important;border-radius:14px!important;}
+.navigation .nav-link span{display:inline-block;width:22px;margin-right:8px;text-align:center;font-size:15px;font-weight:normal;}
+.planner-status.completed{color:#15803d!important}.planner-status.overdue{color:#b91c1c!important}.planner-status.pending{color:#8a5a00!important}
+@media(max-width:800px){.sidebar.open{box-shadow:8px 0 28px rgba(0,0,0,.18)!important}}
